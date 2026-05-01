@@ -1,5 +1,11 @@
 # tAIpst
 
+Um trabalho feito por,
+- Daniel Trindade
+- Ian Araújo
+- Matheus Saraiva
+- Minnael Campelo
+
 ## O Problema
 
 Hoje, os Large Language Models como o Claude ou o ChatGPT são excelentes para gerar códigos em linguagens muito consolidadas e amplamente documentadas nos seus dados de treino, como o LaTeX. No entanto, quando lidamos com tecnologias mais recentes ou de nicho, como o Typst, o cenário muda. Acabamos tendo que lidar com problemas de alucinação sintática e a falta de precisão relacional dos LLMs ao gerar códigos. 
